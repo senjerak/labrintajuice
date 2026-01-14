@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example</title>
+    <script type="text/javascript" src="visual_novel.js"></script>
+    <script type="text/javascript" src="exampleNovel.js"></script>
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body onload="initNovel(800, 600);">
+
+    <div id="novelDiv">
+
+        <div style="position: absolute;
+             left:0; top: 0; z-index:-1">
+            <img id="background0" src="./images/cc330139.jpg">
+        </div>
+
+        <div style="position: absolute;
+             left:0; top: 0; z-index:-1">
+            <img id="background1" src="./images/997.GIF">
+        </div>
+
+        <div id="dialogDiv" style="z-index:100">
+        </div>
+
+    </div>
+
+    <div style="text-align:center; margin-top: 0.5em;">
+        <input type="button" value="Back to Beginning" 16 onclick="initNovel(800, 450)" />
+    </div>
+
+</html>
